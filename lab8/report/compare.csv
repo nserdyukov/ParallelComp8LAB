@@ -1,0 +1,12 @@
+version,procs,t_par,speedup,efficiency
+sequential,1,35.8485,1.00,1.00
+scatterv,1,35.5115,1.01,1.01
+scatterv,2,24.0896,1.49,0.74
+scatterv,4,40.3214,0.89,0.22
+scatterv,8,53.2021,0.67,0.08
+scatterv,16,70.3792,0.51,0.03
+sendrecv,1,20.5396,1.75,1.75
+sendrecv,2,18.1978,1.97,0.98
+sendrecv,4,23.8115,1.51,0.38
+sendrecv,8,50.9546,0.70,0.09
+sendrecv,16,66.9386,0.54,0.03
